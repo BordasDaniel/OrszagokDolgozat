@@ -1,0 +1,28 @@
+﻿<Window x:Class="OrszagokDolgozat.Europai"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OrszagokDolgozat"
+        mc:Ignorable="d"
+        Title="Europai" Height="450" Width="400">
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Label Content="Európai országok" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center" Margin="10"/>
+
+        <ListBox x:Name="lsbEuropaiOrszagok" Margin="10, 0, 10, 0" Height="300" Grid.Row="1">
+            <ListBox.ContextMenu>
+                <ContextMenu>
+                    <MenuItem Header="Mentés" Click="MenuItem_Click" />
+                </ContextMenu>
+            </ListBox.ContextMenu>
+            
+        </ListBox>
+
+    </Grid>
+</Window>
